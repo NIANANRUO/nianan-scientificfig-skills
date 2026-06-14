@@ -1,6 +1,10 @@
 # 念安科研漫画配图 Agent Skill (nianan-scientificfig-skills)
 
-这是一个专为**材料化学、能源科学、AI4S、电池研究**等领域打造的专属 Agent Skill。它能够将枯燥硬核的顶刊论文机理，转化为**原汁原味的“小黑宇宙”马克笔手绘风漫画**。
+> **Fork of [helloianneo/ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations)**
+>
+> 本项目基于 Ian 小黑配图技能（ian-xiaohei-illustrations）改造而来，在保留原有手绘风格 DNA 的基础上，针对**材料化学、能源科学、电池研究、AI4S**等领域进行了深度专业化定制，包括领域专属构图模板、科研动作映射、专业术语旁白规范及严格的科研精准度质检机制。
+
+这是一个专为**材料化学、能源科学、AI4S、电池研究**等领域打造的专属 Agent Skill。它能够将枯燥硬核的顶刊论文机理，转化为**原汁原味的"小黑宇宙"马克笔手绘风漫画**。
 
 ## 🎨 核心特色
 
@@ -31,4 +35,8 @@
 
 ## 🚀 如何使用
 
-将本仓库克隆到你的本地 Agent Skills 目录中，在与 Agent 对话时触发（触发词：科研配图、机制图、念安、科研漫画等）。你可以直接丢给它一篇 JACS 或 Angew 的摘要/机制段落，让它用“三步原创法”帮你画出通俗易懂的漫画解说图！
+将本仓库克隆到你的本地 Agent Skills 目录中，在与 Agent 对话时触发（触发词：科研配图、机制图、念安、科研漫画等）。你可以直接丢给它一篇 JACS 或 Angew 的摘要/机制段落，让它用"三步原创法"帮你画出通俗易懂的漫画解说图！
+
+## 🙏 致谢
+
+本项目改造自 [helloianneo/ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations)，感谢原作者提供的优秀手绘风格基因库与小黑 IP 基础设定。
