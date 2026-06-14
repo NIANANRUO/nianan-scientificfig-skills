@@ -1,0 +1,6 @@
+interface:
+  display_name: "Ian 念安科研配图"
+  short_description: "为科研文章生成治愈系、带有念安IP和铅笔彩虹元素的正文配图资产"
+  default_prompt: "Use $ian-nianan-illustrations 为这篇科研文章设计并生成几张念安专属的治愈系解说配图。"
+policy:
+  allow_implicit_invocation: true
